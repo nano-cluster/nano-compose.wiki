@@ -44,4 +44,6 @@ Welcome to the Nano-Cluster FAQ!
 
 * simplicity
 * observability: with no monkey patching or complex tools, bottle-necks are identified out of the box.
+* no network overhead
+* no network saturation due to inter-container communications
 
